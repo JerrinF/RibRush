@@ -1,0 +1,54 @@
+# Generated Godot cache and Android build tree
+/.godot/
+/android/
+export_credentials.cfg
+
+# Export output
+/build/
+/builds/
+/dist/
+/export/
+/exports/
+*.apk
+*.aab
+*.exe
+*.pck
+*.wasm
+*.zip
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+/.aws/
+/.secrets/
+/secrets/
+credentials.json
+service-account*.json
+keystore.properties
+key.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Temporary files, test saves and diagnostic logs
+/.codex/
+/.flavor-test-*.cfg
+/.rib-rush-test-*/
+/.pack-*.zip
+/tmp/
+/temp/
+/logs/
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
